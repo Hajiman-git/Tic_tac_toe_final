@@ -1,0 +1,8 @@
+player1_wins:1
+player2_wins:0
+player_wins:0
+bot_wins:0
+draws_pvp:0
+draws_pvb:0
+total_games_pvp:1
+total_games_pvb:0
